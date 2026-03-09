@@ -1,0 +1,42 @@
+[
+  {
+    "id": "51f1a500-e2b4-4ecf-8232-d151019845d9",
+    "product_id": "Master Buds 1",
+    "rating": 1,
+    "title": "Broken out of the box",
+    "text": "Right earbud doesn't work. Support was unhelpful.",
+    "date": "2026-03-08"
+  },
+  {
+    "id": "1cf30644-beb7-4c7c-8eab-abe1a749a061",
+    "product_id": "Master Buds 1",
+    "rating": 4,
+    "title": "Good value",
+    "text": "For the price, these are fantastic. Delivery was super fast.",
+    "date": "2026-03-07"
+  },
+  {
+    "id": "f1356c34-0584-4fcd-8ed0-5b42dbef6c80",
+    "product_id": "Master Buds 1",
+    "rating": 1,
+    "title": "Broken out of the box",
+    "text": "Right earbud doesn't work. Support was unhelpful.",
+    "date": "2026-03-08"
+  },
+  {
+    "id": "c34ecb7c-db97-473a-9210-a818f36760d3",
+    "product_id": "Master Buds 1",
+    "rating": 4,
+    "title": "Good value",
+    "text": "For the price, these are fantastic. Delivery was super fast.",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "ff00a9cd-e98e-4c7b-8d77-982977ff883f",
+    "product_id": "Master Buds 1",
+    "rating": 5,
+    "title": "Great sound, okay fit",
+    "text": "The ANC is amazing but they hurt my ears after 2 hours.",
+    "date": "2026-03-08"
+  }
+]
