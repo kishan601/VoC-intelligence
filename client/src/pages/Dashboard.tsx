@@ -3,7 +3,7 @@ import { Layout } from "@/components/Layout";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
 import { TerminalDialog } from "@/components/TerminalDialog";
 import { useReports, useRunAgent } from "@/hooks/use-voc";
-import { Bot, RefreshCw, AlertCircle } from "lucide-react";
+import { Bot, RefreshCw, AlertCircle, LayoutDashboard, Activity } from "lucide-react";
 
 export default function Dashboard() {
   const { data: reports, isLoading, isError, error } = useReports();

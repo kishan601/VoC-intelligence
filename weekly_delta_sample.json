@@ -1,42 +1,42 @@
 [
   {
-    "id": "2a6890b2-842e-40df-ae0c-af48faa17dab",
-    "product_id": "Master Buds 1",
-    "rating": 4,
-    "title": "Good value",
-    "text": "For the price, these are fantastic. Delivery was super fast.",
-    "date": "2026-03-07"
-  },
-  {
-    "id": "28335abe-bd33-4410-94d0-d67a0f42b9ef",
+    "id": "24df11fe-6a5f-4370-ac8c-f5cfd3b6f547",
     "product_id": "Master Buds 1",
     "rating": 5,
     "title": "Great sound, okay fit",
     "text": "The ANC is amazing but they hurt my ears after 2 hours.",
-    "date": "2026-03-03"
-  },
-  {
-    "id": "66e4579b-97c3-42fd-9590-5ed2d5dfe008",
-    "product_id": "Master Buds 1",
-    "rating": 3,
-    "title": "Average",
-    "text": "They are okay. Nothing special. The ANC could be better.",
     "date": "2026-03-08"
   },
   {
-    "id": "d8abc2c8-f5bb-4939-8ce0-cf008fea6926",
+    "id": "ae9f0516-63fe-4fda-abaa-fe95a47d4df2",
     "product_id": "Master Buds 1",
-    "rating": 5,
-    "title": "Great sound, okay fit",
-    "text": "The ANC is amazing but they hurt my ears after 2 hours.",
-    "date": "2026-03-04"
+    "rating": 1,
+    "title": "Broken out of the box",
+    "text": "Right earbud doesn't work. Support was unhelpful.",
+    "date": "2026-03-05"
   },
   {
-    "id": "78d7bf9d-c215-4e16-ab72-c3aea910d143",
+    "id": "4b6f2992-5c22-43bb-8c58-c8ee1cfcd58c",
     "product_id": "Master Buds 1",
     "rating": 2,
     "title": "Battery life is a joke",
     "text": "It dies after 3 hours of use. Also the app keeps crashing.",
-    "date": "2026-03-06"
+    "date": "2026-03-07"
+  },
+  {
+    "id": "e431e840-b215-46bb-934b-439b2ec85d31",
+    "product_id": "Master Buds 1",
+    "rating": 5,
+    "title": "Best earbuds ever",
+    "text": "Sound quality is top tier. Comfort is perfect.",
+    "date": "2026-03-03"
+  },
+  {
+    "id": "fd9bec6f-82c5-4229-8253-5a5df094a755",
+    "product_id": "Master Buds 1",
+    "rating": 5,
+    "title": "Best earbuds ever",
+    "text": "Sound quality is top tier. Comfort is perfect.",
+    "date": "2026-03-07"
   }
 ]
