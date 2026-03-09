@@ -1,0 +1,91 @@
+Product Requirements Document (PRD):
+Autonomous Voice of Customer (VoC)
+Intelligence Agent
+
+Target Duration: 3 Days (Sprint)
+Tech Stack: Python, SQLite/CSV, ClawdBot/OpenClaw LLM API (with Tool Use/Function
+Calling)
+1. Executive Summary
+We are building an autonomous, coding-level AI agent that natively ingests, processes, and
+analyzes public e-commerce reviews to generate structured product and competitor intelligence.
+The agent will run on a weekly schedule to scrape new reviews, manage its own database, and
+automatically output actionable insights for Product, Marketing, and Support teams based on
+both historical data and weekly deltas.
+2. Problem Statement
+PMs and Marketing teams need continuous, structured insights from customer reviews without
+manual effort. A static analysis quickly becomes outdated. We need a fully autonomous AI
+agent that not only clusters feedback into themes and answers questions but also manages its
+own data pipeline, continuously updates itself weekly, and proactively pushes action items to
+relevant teams.
+You may build this AI Agent in Clawdbot.
+3. Scope &amp; Constraints
+● Target Products: 2 comparable audio/wearable products (Suggested: Master Buds 1
+and Master Buds Max).
+● Data Source: Public reviews from Amazon and/or Flipkart.
+● Data Volume: 500–1,000 initial reviews per product, plus weekly incremental additions.
+● Data Privacy (Strict Constraint): No proprietary, internal, or private company data may
+be used. The system must only process publicly available data.
+● Architecture Shift: The ClawdBot/OpenClaw agent must execute all steps, including
+web scraping, data ingestion, cleaning, and storage via tool-use (function calling).
+4. Functional Requirements
+Epic 1: Agent-Driven Data Ingestion &amp; Storage Pipeline
+
+● Requirement 1.1 (Agent Scraping): The AI agent must be configured with web-
+scraping tools (e.g., BeautifulSoup, Playwright, or specific scraping APIs) to fetch
+reviews directly from product URLs.
+● Requirement 1.2 (Weekly Automation): The agent&#39;s execution must be automated via
+a scheduler (e.g., Cron, GitHub Actions, or Airflow) to run a weekly ingestion cycle.
+● Requirement 1.3 (Incremental Sampling): During its weekly run, the agent must
+identify and capture only new reviews. It must output a sample log of these new reviews
+in the current iteration to prove the delta pipeline works.
+● Requirement 1.4 (Agent Data Management): The agent must independently clean the
+scraped data (parsing Rating, Title, Text, Date, Product ID) and execute SQL/file
+commands to append this data into a local SQLite database or CSV.
+Epic 2: NLP &amp; Thematic Processing (Agent-Executed)
+● Requirement 2.1: Upon ingesting new data, the agent must evaluate the Text and Title
+of each review.
+● Requirement 2.2: The agent categorizes the overall sentiment as Positive, Negative, or
+Neutral.
+● Requirement 2.3: The agent tags each review with 1 or more predefined themes (e.g.,
+Sound Quality, Battery Life, Comfort/Fit, App Experience, Price/Value, Delivery, Build
+Quality, ANC).
+Epic 3: Automated Action Items &amp; Cross-Functional Reporting
+● Requirement 3.1 (Global Analysis): The agent must run an analysis across all
+accumulated reviews in the database to generate a comprehensive &quot;Action Item Report&quot;
+segmented by department (e.g., hardware improvements for Product, messaging shifts
+for Marketing, troubleshooting guides for Support).
+● Requirement 3.2 (Weekly Delta Analysis): After each weekly run, the agent must
+generate a targeted &quot;Weekly Action Item Report&quot; based strictly on the new reviews
+captured that week, highlighting sudden spikes in specific complaints or sudden praise.
+Epic 4: Conversational Querying &amp; Grounding
+● Requirement 4.1: Give the agent a system prompt/personality defined as a &quot;Voice of
+Customer Analyst&quot; (documented in SOUL.md).
+● Requirement 4.2: The agent must be available for conversational queries, answering
+analytical questions grounded purely in its managed database to prevent hallucination.
+○ Sample Query: “What does Product B do better than Product A on comfort and
+ANC?”
+
+5. Expected Deliverables (End of Sprint)
+
+1. Code Repository: Git repo containing the Python scheduler, agent framework, and tool
+definitions for scraping/SQL.
+2. Documentation: README.md detailing setup, environment variables, scheduler
+configuration, and usage.
+3. Agent Identity: SOUL.md file describing the agent&#39;s configuration, personality, and
+instructions.
+4. Initial Output: The starting dataset file(s) managed by the agent.
+5. Delta Proof: A log or snapshot showing a sample of newly scraped reviews from a
+secondary run.
+6. Automated Reports: Generated Markdown or text files showing the &quot;Global Action
+Items&quot; and &quot;Weekly Delta Action Items&quot; segmented by team.
+7. Demo: A short doc or Loom link showing the scheduled run, the reports, and
+conversational querying.
+6. Success Metrics &amp; Evaluation Criteria
+● Agent Autonomy: The ClawdBot agent successfully utilizes tools to execute data
+ingestion and storage without manual script execution.
+● Delta Handling: The system successfully identifies, captures, and analyzes new weekly
+reviews without duplicating old data.
+● Actionability: The generated action items are highly specific to different teams
+(Product, Marketing, QA) rather than generic summaries.
+● Grounding: Low hallucination; all answers and reports directly cite or reflect the
+underlying scraped reviews.
